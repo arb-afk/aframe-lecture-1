@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aframe Experience</title>
+    <script src="https://aframe.io/releases/1.7.0/aframe.min.js"></script>
+</head>
+<body>
+    <!-- Positioning Objects in 3D Space w/ A-Frame -->
+    <a-scene>
+        <a-box
+            width="4"
+            height="2"
+            depth="0.2"
+            color="#457B9D"
+            position="0 1 -7"
+            rotation="90 0 0"
+            scale="-1 1 2">
+
+            <a-circle
+                color="#0A369D"
+                side="double"
+                position="2 0 0.11"
+                rotation="90 0 0">
+            </a-circle>
+        </a-box>
+
+        <a-circle
+            color="#FFB100"
+            side="double"
+            position="-2 1 -8"
+            scale="2 2 1">
+        </a-circle>
+
+        <a-cylinder
+            radius="2"
+            height="2"
+            color="#1D3557"
+            segments-radial="6"
+            open-ended="true"
+            side="double"
+            position="0 1 0"
+            rotation="0 -90 90"
+            scale="2 2 1">
+        </a-cylinder>
+    </a-scene> 
+

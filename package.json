@@ -1,0 +1,13 @@
+{
+  "name": "aframe-lecture",
+  "version": "1.0.0",
+  "description": "A-Frame Lecture Examples",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": ["aframe", "vr", "webxr"],
+  "author": "",
+  "license": "ISC"
+}
+
